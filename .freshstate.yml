@@ -1,0 +1,8 @@
+# freshstate dogfooding config
+files:
+  - path: README.md
+    max_age: 30d
+    severity: warning
+  - path: CHANGELOG.md
+    max_age: 30d
+    severity: warning
